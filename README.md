@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="hi, i'm avni: cs + math @ uvic" width="100%" />
+<img src="assets/banner.svg" alt="hi, i'm avni: cs + math @ uvic" width="100%" />
 
 ### about
 
