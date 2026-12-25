@@ -41,7 +41,7 @@
       <a href="https://github.com/avnivohra/real-estate-manager">code</a>
       <ul>
         <li>Manages owners, tenants, houses and apartments, with rentals, sales, commission, rent estimates, search and an audit log</li>
-        <li>Started as a two-person SENG 265 project with Leon Deng (UML design, then Java). After the course, I added a web interface and API, saving to disk, an "end a rental" feature and automated tests</li>
+        <li>Started as a SENG 265 project with a project partner (UML design, then Java). After the course, I added a web interface and API, saving to disk, an "end a rental" feature and automated tests</li>
       </ul>
       <img src="https://img.shields.io/badge/Java_17-151024?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 17" />
       <img src="https://img.shields.io/badge/Maven-151024?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
